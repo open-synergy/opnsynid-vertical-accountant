@@ -521,6 +521,15 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_rr110
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1101__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1102__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr110__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_rr110
 #: model:ir.model,name:ssi_accountant_general_audit_ws_rr110.model_ws_rr110
 msgid "General Audit WS RA.110"
 msgstr ""
@@ -835,6 +844,18 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_rr110.field_ws_rr1102__partner_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_rr110.field_ws_rr110__partner_id
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_rr110
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1101__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1102__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr110__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_rr110
@@ -1177,6 +1198,18 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_rr110.field_ws_rr1102__work_task_type_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_rr110.field_ws_rr110__work_task_type_id
 msgid "Work Task Type"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_rr110
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1101__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr1102__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_rr110.field_ws_rr110__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_rr110
