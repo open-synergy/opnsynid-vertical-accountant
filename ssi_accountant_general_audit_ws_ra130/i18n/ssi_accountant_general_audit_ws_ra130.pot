@@ -403,6 +403,14 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_ra130
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra1301__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra130
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__general_audit_computation_id
 msgid "General Audit Computation"
 msgstr ""
@@ -697,6 +705,17 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra1301__partner_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__partner_id
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra130
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra1301__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_ra130
@@ -1009,4 +1028,15 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra1301__work_task_type_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__work_task_type_id
 msgid "Work Task Type"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra130
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra1301__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra130.field_accountant_general_audit_ws_ra130__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
