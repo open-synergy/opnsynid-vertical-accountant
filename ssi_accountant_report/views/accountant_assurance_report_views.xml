@@ -45,7 +45,12 @@
     <field name="arch" type="xml">
         <data>
             <xpath expr="//field[@name='restatement']" position="before">
-                <field name="opinion_id" />
+                <field
+                        name="allowed_opinion_ids"
+                        widget="many2many_tags"
+                        invisible="1"
+                    />
+                <field name="opinion_id" domain="[('id','in',allowed_opinion_ids)]" />
             </xpath>
         </data>
     </field>

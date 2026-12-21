@@ -2,7 +2,7 @@
 # Copyright 2022 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl-3.0-standalone.html).
 
-from odoo import _, fields, models
+from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
 from odoo.addons.ssi_decorator import ssi_decorator
@@ -16,6 +16,14 @@ class AccountantAssuranceReport(models.Model):
     restatement_id = fields.Many2one(
         comodel_name="accountant.assurance_report",
     )
+    allowed_opinion_ids = fields.Many2many(
+        string="Allowed Opinions",
+        comodel_name="accountant.opinion",
+        compute="_compute_allowed_opinion_ids",
+        store=False,
+        compute_sudo=True,
+        help="Opinions that can be selected for the service of this report.",
+    )
     opinion_id = fields.Many2one(
         string="Opinion",
         comodel_name="accountant.opinion",
@@ -27,6 +35,21 @@ class AccountantAssuranceReport(models.Model):
             ],
         },
     )
+
+    @api.depends(
+        "service_id",
+        "service_id.allowed_opinion_ids",
+    )
+    def _compute_allowed_opinion_ids(self):
+        """Compute the opinions selectable on the report.
+
+        A service without any allowed opinion offers every active opinion.
+        """
+        for record in self:
+            result = record.service_id.allowed_opinion_ids
+            if not result:
+                result = self.env["accountant.opinion"].search([])
+            record.allowed_opinion_ids = result
 
     @ssi_decorator.pre_confirm_check()
     def _01_check_opinion(self):
