@@ -1893,6 +1893,17 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_accountant_general_audit
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_adjustment_entry__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_trial_balance__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_mixin__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_accountant_general_audit
 #: model:ir.module.category,name:ssi_accountant_general_audit.assurance_general_audit_data_module_category
 #: model:ir.module.category,name:ssi_accountant_general_audit.assurance_general_audit_workflow_module_category
 #: model:ir.ui.menu,name:ssi_accountant_general_audit.menu_accountant_configuration_general_audit
@@ -3172,6 +3183,20 @@ msgid "Partner"
 msgstr ""
 
 #. module: ssi_accountant_general_audit
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_adjustment_entry__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_trial_balance__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_mixin__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_accountant_general_audit
 #: model:accountant.client_account,name:ssi_accountant_general_audit.demo_account1
 msgid "Petty Cash"
 msgstr ""
@@ -4220,6 +4245,21 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_mixin__work_task_type_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_type__work_task_type_id
 msgid "Work Task Type"
+msgstr ""
+
+#. module: ssi_accountant_general_audit
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_adjustment_entry__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_client_trial_balance__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_control__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit.field_accountant_general_audit_worksheet_mixin__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_accountant_general_audit
