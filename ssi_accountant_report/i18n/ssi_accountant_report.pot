@@ -173,6 +173,11 @@ msgid "Allowed Creditors"
 msgstr ""
 
 #. module: ssi_accountant_report
+#: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_assurance_report__allowed_opinion_ids
+msgid "Allowed Opinions"
+msgstr ""
+
+#. module: ssi_accountant_report
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_assurance_report__allowed_partner_ids
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_nonassurance_report__allowed_partner_ids
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_report_mixin__allowed_partner_ids
@@ -527,6 +532,15 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_accountant_report
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_assurance_report__note
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_nonassurance_report__note
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_report_mixin__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_accountant_report
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_assurance_report__go_public
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_nonassurance_report__go_public
 #: model:ir.model.fields,field_description:ssi_accountant_report.field_accountant_report_mixin__go_public
@@ -755,8 +769,25 @@ msgid "Opinion"
 msgstr ""
 
 #. module: ssi_accountant_report
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_assurance_report__allowed_opinion_ids
+msgid "Opinions that can be selected for the service of this report."
+msgstr ""
+
+#. module: ssi_accountant_report
 #: model_terms:ir.ui.view,arch_db:ssi_accountant_report.accountant_service_view_form
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_accountant_report
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_assurance_report__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_nonassurance_report__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_report_mixin__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_accountant_report
@@ -1044,4 +1075,16 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_accountant_report.field_accountant_nonassurance_report__website_message_ids
 #: model:ir.model.fields,help:ssi_accountant_report.field_accountant_report_mixin__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_accountant_report
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_assurance_report__state
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_nonassurance_report__state
+#: model:ir.model.fields,help:ssi_accountant_report.field_accountant_report_mixin__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
