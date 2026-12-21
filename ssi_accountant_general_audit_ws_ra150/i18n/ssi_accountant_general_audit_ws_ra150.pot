@@ -1059,6 +1059,21 @@ msgid "Fraud factor analysis"
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_ra150
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1501__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1502__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1503__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1504__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1505__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1506__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1507__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1508__note
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra150__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra150
 #: model:ir.model,name:ssi_accountant_general_audit_ws_ra150.model_ws_ra150
 msgid "General Audit WS RA.150"
 msgstr ""
@@ -1949,6 +1964,24 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra150.field_ws_ra1508__partner_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra150.field_ws_ra150__partner_id
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra150
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1501__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1502__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1503__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1504__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1505__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1506__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1507__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1508__company_partner_id
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra150__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_accountant_general_audit_ws_ra150
@@ -2904,4 +2937,22 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra150.field_ws_ra1508__work_task_type_id
 #: model:ir.model.fields,field_description:ssi_accountant_general_audit_ws_ra150.field_ws_ra150__work_task_type_id
 msgid "Work Task Type"
+msgstr ""
+
+#. module: ssi_accountant_general_audit_ws_ra150
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1501__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1502__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1503__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1504__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1505__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1506__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1507__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra1508__state
+#: model:ir.model.fields,help:ssi_accountant_general_audit_ws_ra150.field_ws_ra150__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
